@@ -1,0 +1,8 @@
+{% extends 'admin/base.html' %}{% block title %}SDI quality{% endblock %}{% block content %}
+<h1>Personalization quality</h1><p>Aggregate collection coverage and explicit user feedback. These counts do not include browsing history or inferred reading behaviour.</p>
+<h2>Collection coverage</h2><p>{{ mapped }} of {{ total }} active resources have topic mappings. {{ unmapped }} remain unmapped.</p>
+<p><a href="/admin/interest-labels/">Review interest labels and aliases</a> · <a href="/admin/topic-requests/">Review missing-topic suggestions</a></p>
+<h2>Feedback</h2><p>{{ saved }} saved resource records.</p><table><thead><tr><th>Preference</th><th>Records</th></tr></thead><tbody>{% for row in feedback %}<tr><td>{{ row.preference }}</td><td>{{ row.count }}</td></tr>{% empty %}<tr><td colspan="2">No feedback yet.</td></tr>{% endfor %}</tbody></table>
+<h2>Local source processing</h2><table><thead><tr><th>Source</th><th>Baseline completed</th><th>Last progress</th></tr></thead><tbody>{% for row in sources %}<tr><td>{{ row.source }}</td><td>{{ row.baseline_completed|yesno:'Yes,No' }}</td><td>{{ row.updated_at }}</td></tr>{% endfor %}</tbody></table>
+<p>Use the mapping audit export to assess semantic precision. Rule weights are not confidence probabilities. Feedback counts describe actions rather than recommendation success rates.</p>
+{% endblock %}

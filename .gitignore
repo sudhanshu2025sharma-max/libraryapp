@@ -1,76 +1,58 @@
-# OSX
-#
-.DS_Store
 
-# Xcode
-#
-build/
-*.pbxuser
-!default.pbxuser
-*.mode1v3
-!default.mode1v3
-*.mode2v3
-!default.mode2v3
-*.perspectivev3
-!default.perspectivev3
-xcuserdata
-*.xccheckout
-*.moved-aside
-DerivedData
-*.hmap
-*.ipa
-*.xcuserstate
-**/.xcode.env.local
+# Environment and secrets
+.env
+.env.*
+!.env.example
 
-# Android/IntelliJ
-#
-build/
-.idea
-.gradle
-local.properties
-*.iml
-*.hprof
-.cxx/
-*.keystore
-!debug.keystore
-.kotlin/
+# Local databases and dumps
+website_database.sql
+backend/db.sqlite3
+backend/db.sqlite3-*
 
-# node.js
-#
+# Node.js
+.npm-cache/
 node_modules/
-npm-debug.log
-yarn-error.log
+mobile/node_modules/
+mobile/node_modules.incomplete/
+mobile/package-lock.incomplete.json
 
-# fastlane
-#
-# It is recommended to not store the screenshots in the git repo. Instead, use fastlane to re-generate the
-# screenshots whenever they are needed.
-# For more information about the recommended setup visit:
-# https://docs.fastlane.tools/best-practices/source-control/
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+*.py[cod]
 
-**/fastlane/report.xml
-**/fastlane/Preview.html
-**/fastlane/screenshots
-**/fastlane/test_output
+# Android
+.gradle-cache/
+mobile/android/.gradle/
+mobile/android/build/
+mobile/android/app/build/
+mobile/android/app/debug.keystore
 
-# Bundle artifact
-*.jsbundle
+# iOS
+mobile/ios/Pods/
 
-# Ruby / CocoaPods
-**/Pods/
-/vendor/bundle/
+# Application-generated files
+backend/ebook_catalog.version
+backend/.ebook_cover_rate
+backend/.catalogue_cover_cache/
+backend/staticfiles/
 
-# Temporary files created by Metro to check the health of the file watcher
-.metro-health-check*
+# Setup and temporary files
+.setup/*.pid
+.setup/phone-ip
+.setup/playwright-browsers/
 
-# testing
-/coverage
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
 
-# Yarn
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/sdks
-!.yarn/versions
-android/app/debug.keystore
+# Local development tools
+.android-sdk/
+.nvm/
+
+# Large local databases and Android SDK downloads
+backend/db.pre-postgres.sqlite3
+backend/db.postgres-transfer.sqlite3
+.setup/commandlinetools-linux-*_latest.zip

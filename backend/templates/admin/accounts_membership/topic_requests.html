@@ -1,0 +1,12 @@
+{% extends 'admin/base.html' %}
+{% block title %}Topic suggestions{% endblock %}
+{% block content %}
+<h1>Topic suggestions</h1>
+<p>Review requested interests against the OpenAlex vocabulary. Suggestions remain outside user selections and matching until a controlled topic is available.</p>
+<table><thead><tr><th>Topic</th><th>Requested by</th><th>Received</th><th>Review</th></tr></thead><tbody>
+{% for suggestion in page %}
+<tr><td>{{ suggestion.label }}</td><td>{{ suggestion.identity.entry_number }}</td><td>{{ suggestion.created_at }}</td><td><form method="post">{% csrf_token %}<input type="hidden" name="suggestion_id" value="{{ suggestion.pk }}"><button class="secondary">Mark reviewed</button></form></td></tr>
+{% empty %}<tr><td colspan="4">No pending topic suggestions.</td></tr>{% endfor %}
+</tbody></table>
+<nav aria-label="Topic suggestion pages">{% if page.has_previous %}<a href="?page={{ page.previous_page_number }}">Previous</a>{% endif %} Page {{ page.number }} of {{ page.paginator.num_pages }} {% if page.has_next %}<a href="?page={{ page.next_page_number }}">Next</a>{% endif %}</nav>
+{% endblock %}

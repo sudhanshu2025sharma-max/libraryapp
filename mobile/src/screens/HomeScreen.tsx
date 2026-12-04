@@ -463,6 +463,7 @@ export function HomeScreen({
           />
         }
       >
+
         {/* Fast Search Bar */}
         <Tactile
           accessibilityRole="search"

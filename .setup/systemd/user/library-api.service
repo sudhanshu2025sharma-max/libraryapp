@@ -1,0 +1,14 @@
+[Unit]
+StartLimitIntervalSec=0
+Description=Library API and custom administration dashboard
+After=network.target
+[Service]
+ExecStartPre=/home/baadalvm/libraryApp/backend/.venv/bin/python /home/baadalvm/libraryApp/scripts/check-media-volume.py
+WorkingDirectory=/home/baadalvm/libraryApp/backend
+ExecStart=/home/baadalvm/libraryApp/backend/.venv/bin/gunicorn config.wsgi:application --bind 0.0.0.0:8787 --workers 2 --timeout 60
+Restart=on-failure
+RestartSec=5
+StandardOutput=append:/data/library-app/logs/api.log
+StandardError=append:/data/library-app/logs/api.log
+[Install]
+WantedBy=default.target

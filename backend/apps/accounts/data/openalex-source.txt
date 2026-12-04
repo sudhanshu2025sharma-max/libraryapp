@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/ourresearch/openalex-topic-classification/98df3b96c36128819075dd86949c9f18411fab40/v2/data/topics/topics.json

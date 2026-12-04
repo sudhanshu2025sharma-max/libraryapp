@@ -1,0 +1,91 @@
+[2026-11-12 16:13:43 +0530] [112149] [INFO] Starting gunicorn 23.0.0
+[2026-11-12 16:13:43 +0530] [112149] [INFO] Listening at: http://127.0.0.1:8787 (112149)
+[2026-11-12 16:13:43 +0530] [112149] [INFO] Using worker: gthread
+[2026-11-12 16:13:43 +0530] [112150] [INFO] Booting worker with pid: 112150
+[2026-11-12 16:13:43 +0530] [112151] [INFO] Booting worker with pid: 112151
+[2026-11-12 16:14:37 +0530] [112149] [INFO] Handling signal: hup
+[2026-11-12 16:14:37 +0530] [112149] [INFO] Hang up: Master
+[2026-11-12 16:14:37 +0530] [112574] [INFO] Booting worker with pid: 112574
+[2026-11-12 16:14:37 +0530] [112575] [INFO] Booting worker with pid: 112575
+[2026-11-12 16:14:37 +0530] [112150] [INFO] Worker exiting (pid: 112150)
+[2026-11-12 16:14:37 +0530] [112151] [INFO] Worker exiting (pid: 112151)
+[2026-11-12 16:14:43 +0530] [112149] [INFO] Handling signal: term
+[2026-11-12 16:14:43 +0530] [112575] [INFO] Worker exiting (pid: 112575)
+[2026-11-12 16:14:43 +0530] [112574] [INFO] Worker exiting (pid: 112574)
+[2026-11-12 16:14:44 +0530] [112149] [INFO] Shutting down: Master
+[2026-11-15 15:45:44 +0530] [19774] [INFO] Starting gunicorn 23.0.0
+[2026-11-15 15:45:44 +0530] [19774] [INFO] Listening at: http://127.0.0.1:8787 (19774)
+[2026-11-15 15:45:44 +0530] [19774] [INFO] Using worker: gthread
+[2026-11-15 15:45:44 +0530] [19775] [INFO] Booting worker with pid: 19775
+[2026-11-15 15:45:44 +0530] [19776] [INFO] Booting worker with pid: 19776
+Not Found: /api/ebooks/290719/cover/
+Not Found: /api/ebooks/415833/cover/
+Not Found: /api/ebooks/445675/cover/
+Not Found: /api/ebooks/397532/cover/
+Not Found: /api/ebooks/445686/cover/
+Not Found: /api/ebooks/373078/cover/
+Not Found: /api/ebooks/408615/cover/
+Not Found: /api/ebooks/341986/cover/
+Not Found: /api/ebooks/374510/cover/
+Not Found: /api/ebooks/411792/cover/
+Not Found: /api/ebooks/451974/cover/
+Not Found: /api/ebooks/290719/cover/
+Not Found: /api/ebooks/415833/cover/
+Not Found: /api/ebooks/445675/cover/
+Not Found: /api/ebooks/445686/cover/
+Not Found: /api/ebooks/374510/cover/
+Not Found: /api/ebooks/408615/cover/
+Not Found: /api/ebooks/451974/cover/
+Not Found: /api/ebooks/397532/cover/
+Not Found: /api/ebooks/341986/cover/
+Not Found: /api/ebooks/397532/cover/
+Not Found: /api/ebooks/341986/cover/
+Not Found: /api/ebooks/411792/cover/
+Not Found: /api/ebooks/373078/cover/
+Not Found: /api/ebooks/373078/cover/
+Not Found: /api/ebooks/311989/cover/
+Not Found: /api/ebooks/354138/cover/
+Not Found: /api/ebooks/356540/cover/
+Not Found: /api/ebooks/401383/cover/
+Not Found: /api/ebooks/385326/cover/
+Not Found: /api/ebooks/316990/cover/
+Not Found: /api/ebooks/316990/cover/
+Not Found: /api/ebooks/312186/cover/
+Not Found: /api/ebooks/311649/cover/
+Not Found: /api/ebooks/317097/cover/
+Not Found: /api/ebooks/311880/cover/
+Not Found: /api/ebooks/444493/cover/
+Not Found: /api/ebooks/336716/cover/
+Not Found: /api/ebooks/417415/cover/
+Not Found: /api/ebooks/355935/cover/
+Not Found: /api/ebooks/355935/cover/
+Not Found: /api/ebooks/354711/cover/
+Not Found: /api/ebooks/348567/cover/
+Not Found: /api/ebooks/396003/cover/
+Not Found: /api/ebooks/387960/cover/
+Not Found: /api/ebooks/355936/cover/
+Not Found: /api/ebooks/355936/cover/
+Not Found: /api/ebooks/311989/cover/
+Not Found: /api/ebooks/355856/cover/
+Not Found: /api/ebooks/354711/cover/
+Not Found: /api/ebooks/390924/cover/
+Not Found: /api/ebooks/355856/cover/
+Not Found: /api/ebooks/390924/cover/
+Not Found: /api/ebooks/396003/cover/
+Not Found: /api/ebooks/396003/cover/
+Not Found: /api/ebooks/410100/cover/
+Not Found: /api/ebooks/417415/cover/
+Not Found: /api/ebooks/354138/cover/
+Not Found: /api/ebooks/390912/cover/
+Not Found: /api/ebooks/321870/cover/
+[2026-11-15 16:24:19 +0530] [19774] [INFO] Handling signal: hup
+[2026-11-15 16:24:19 +0530] [19774] [INFO] Hang up: Master
+[2026-11-15 16:24:19 +0530] [31127] [INFO] Booting worker with pid: 31127
+[2026-11-15 16:24:19 +0530] [31128] [INFO] Booting worker with pid: 31128
+[2026-11-15 16:24:20 +0530] [19775] [INFO] Worker exiting (pid: 19775)
+[2026-11-15 16:24:20 +0530] [19776] [INFO] Worker exiting (pid: 19776)
+[2026-11-15 16:24:20 +0530] [19774] [ERROR] Worker (pid:19775) was sent SIGTERM!
+[2026-11-16 09:24:58 +0530] [19774] [INFO] Handling signal: term
+[2026-11-16 09:24:58 +0530] [19774] [ERROR] Worker (pid:31127) was sent SIGHUP!
+[2026-11-16 09:24:58 +0530] [19774] [ERROR] Worker (pid:31128) was sent SIGHUP!
+[2026-11-16 09:24:58 +0530] [19774] [INFO] Shutting down: Master

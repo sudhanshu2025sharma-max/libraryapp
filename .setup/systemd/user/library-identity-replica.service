@@ -1,0 +1,15 @@
+[Unit]
+StartLimitIntervalSec=0
+Description=Library development identity replica
+After=network.target
+[Service]
+WorkingDirectory=/opt/iitd-mock-identity/oauth-provider
+Environment=KRB5CCNAME=FILE:/data/library-app/tmp/identity-replica.ccache
+Environment=KRB5_CONFIG=/opt/iitd-mock-identity/config/krb5.conf
+ExecStart=/opt/iitd-mock-identity/oauth-provider/venv/bin/python manage.py runserver 0.0.0.0:9999 --noreload
+Restart=on-failure
+RestartSec=5
+StandardOutput=append:/data/library-app/logs/identity-replica.log
+StandardError=append:/data/library-app/logs/identity-replica.log
+[Install]
+WantedBy=default.target

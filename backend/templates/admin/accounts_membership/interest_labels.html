@@ -1,0 +1,6 @@
+{% extends 'admin/base.html' %}{% block title %}Interest labels{% endblock %}
+{% block content %}<h1>Interest labels and aliases</h1><p>Use clear, specific labels. Canonical OpenAlex IDs and original source labels are preserved. Aliases improve search and resource mapping.</p>
+<form method="get"><label>Find a term <input name="q" value="{{ query }}"></label><button>Search</button></form>
+{% if term %}<h2>{{ term.label }}</h2><p>{{ term.pk }}</p><form method="post">{% csrf_token %}<input type="hidden" name="term" value="{{ term.pk }}">{{ form.as_p }}<button>Save presentation</button></form>{% endif %}
+<table><thead><tr><th>Original label</th><th>Display label</th><th>Edit</th></tr></thead><tbody>{% for row in page %}<tr><td>{{ row.label }}</td><td>{{ row.display_name|default:row.label }}</td><td><a href="?term={{ row.pk|urlencode }}">Edit</a></td></tr>{% endfor %}</tbody></table>
+{% if page.has_previous %}<a href="?q={{ query|urlencode }}&page={{ page.previous_page_number }}">Previous</a>{% endif %} {{ page.number }} / {{ page.paginator.num_pages }} {% if page.has_next %}<a href="?q={{ query|urlencode }}&page={{ page.next_page_number }}">Next</a>{% endif %}{% endblock %}

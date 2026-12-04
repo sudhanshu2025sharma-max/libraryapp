@@ -1,0 +1,14 @@
+[Unit]
+StartLimitIntervalSec=0
+Description=Library sequential Koha membership worker
+After=network.target
+[Service]
+ExecStartPre=/home/baadalvm/libraryApp/backend/.venv/bin/python /home/baadalvm/libraryApp/scripts/check-media-volume.py
+WorkingDirectory=/home/baadalvm/libraryApp
+ExecStart=/home/baadalvm/libraryApp/backend/.venv/bin/python /home/baadalvm/libraryApp/scripts/run-membership-worker.py
+Restart=on-failure
+RestartSec=5
+StandardOutput=append:/data/library-app/logs/membership-worker.log
+StandardError=append:/data/library-app/logs/membership-worker.log
+[Install]
+WantedBy=default.target

@@ -1,0 +1,12 @@
+[Unit]
+Description=Library resource mapping and in-app SDI alerts
+After=network.target
+[Service]
+WorkingDirectory=/home/baadalvm/libraryApp
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/baadalvm/libraryApp/backend/.venv/bin/python /home/baadalvm/libraryApp/backend/manage.py run_sdi --watch --interval 120
+Restart=on-failure
+RestartSec=10
+Nice=10
+[Install]
+WantedBy=default.target
